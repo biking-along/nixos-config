@@ -7,6 +7,7 @@ with lib; let
   cfg = config.modules.shared.workstation.software;
 in {
   imports = [
+    ./npm.nix
     ./steam.nix
     ./taildrive.nix
     ./tofinoDAV.nix
@@ -25,6 +26,7 @@ in {
   config = mkIf cfg.enable {
     modules.shared.workstation = {
       software = {
+        npm.enable = lib.mkDefault true;
         steam.enable = lib.mkDefault true;
         taildrive.enable = lib.mkDefault true;
         tofinoDAV.enable = lib.mkDefault true;
