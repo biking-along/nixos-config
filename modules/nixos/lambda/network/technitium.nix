@@ -4,8 +4,6 @@
     openFirewall = true;
     firewallTCPPorts = [
       53
-      5380
-      53443
     ];
     firewallUDPPorts = [
       53

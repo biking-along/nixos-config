@@ -72,7 +72,7 @@
         technitium-dns = {
           loadBalancer.servers = [
             {
-              url = "http://192.168.0.192:53443";
+              url = "http://0.0.0.0:5380";
             }
           ];
         };
@@ -117,7 +117,7 @@
         };
         technitium-dns = {
           entryPoints = ["websecure"];
-          rule = "Host(`dns.bikingalong.com`)";
+          rule = "Host(`ns2.bikingalong.com`)";
           service = "technitium-dns";
           tls.certResolver = "letsencrypt";
           middlewares = ["authentik"];

@@ -179,7 +179,7 @@
           };
           technitium = {
             entryPoints = ["websecure"];
-            rule = "Host(`dns-console.bikingalong.com`)";
+            rule = "Host(`ns1.bikingalong.com`)";
             service = "technitium";
             tls.certResolver = "letsencrypt";
             # middlewares = ["authentik"];
