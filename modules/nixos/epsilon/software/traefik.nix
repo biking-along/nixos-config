@@ -182,7 +182,7 @@
             rule = "Host(`dns-console.bikingalong.com`)";
             service = "technitium";
             tls.certResolver = "letsencrypt";
-            middlewares = ["authentik"];
+            # middlewares = ["authentik"];
           };
         };
       };
