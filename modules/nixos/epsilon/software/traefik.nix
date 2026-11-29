@@ -115,6 +115,13 @@
               }
             ];
           };
+          technitium = {
+            loadBalancer.servers = [
+              {
+                url = "http://127.0.0.1:5380";
+              }
+            ];
+          };
         };
         routers = {
           catchall-404 = {
@@ -167,6 +174,13 @@
             entryPoints = ["websecure"];
             rule = "Host(`pikvm.bikingalong.com`)";
             service = "pikvm";
+            tls.certResolver = "letsencrypt";
+            middlewares = ["authentik"];
+          };
+          technitium = {
+            entryPoints = ["websecure"];
+            rule = "Host(`dns-console.bikingalong.com`)";
+            service = "technitium";
             tls.certResolver = "letsencrypt";
             middlewares = ["authentik"];
           };
