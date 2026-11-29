@@ -23,5 +23,6 @@
     thunderbird
     soapyuhd
     soapysdr
+    gimp-with-plugins
   ];
 }

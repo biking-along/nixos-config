@@ -4,9 +4,9 @@
   ...
 }:
 with lib; let
-  cfg = config.modules.shared.workstation.npm;
+  cfg = config.modules.shared.workstation.software.npm;
 in {
-  options.modules.shared.workstation.npm.enable = mkOption {
+  options.modules.shared.workstation.software.npm.enable = mkOption {
     default = false;
     type = types.bool;
     description = ''
