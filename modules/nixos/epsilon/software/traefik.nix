@@ -12,7 +12,7 @@
         email = "bikingalong@pm.me";
         storage = "/var/lib/traefik/acme.json";
         dnsChallenge = {
-          provider = "cloudflare";
+          provider = "rfc2136";
           resolvers = ["1.1.1.1:53" "9.9.9.9:53"];
           propagation = {
             delayBeforeChecks = "10s";

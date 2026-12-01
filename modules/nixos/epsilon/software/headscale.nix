@@ -49,8 +49,8 @@
           magic_dns = true;
           override_local_dns = false;
           nameservers.global = [
-            "1.1.1.1"
-            "9.9.9.9"
+            "104.204.64.67"
+            "104.204.64.68"
           ];
         };
         derp.server = {
