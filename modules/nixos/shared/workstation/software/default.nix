@@ -7,7 +7,6 @@ with lib; let
   cfg = config.modules.shared.workstation.software;
 in {
   imports = [
-    ./npm.nix
     ./steam.nix
     ./taildrive.nix
     ./tofinoDAV.nix
