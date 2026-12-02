@@ -25,7 +25,6 @@ in {
   config = mkIf cfg.enable {
     modules.shared.workstation = {
       software = {
-        npm.enable = lib.mkDefault true;
         steam.enable = lib.mkDefault true;
         taildrive.enable = lib.mkDefault true;
         tofinoDAV.enable = lib.mkDefault true;
