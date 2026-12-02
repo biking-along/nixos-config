@@ -125,7 +125,7 @@
           technitium2 = {
             loadBalancer.servers = [
               {
-                url = "https://192.168.0.192:443";
+                url = "http://192.168.0.192:80";
               }
             ];
           };
