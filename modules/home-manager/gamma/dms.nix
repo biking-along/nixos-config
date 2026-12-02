@@ -148,11 +148,12 @@
           island = true;
           islandHoverOpenDelay = 50;
           islandHoverCloseDelay = 50;
-          islandSatelliteGap = 12;
+          islandSatelliteGap = 0;
           islandSatelliteBackground = true;
-          islandSatelliteGothCorners = true;
+          islandSatelliteGothCorners = false;
           islandSatellitePosition = "island";
           islandSatelliteSwoopRadius = 30;
+          connectedPopouts = true;
         }
       ];
       controlCenterWidgets = [
