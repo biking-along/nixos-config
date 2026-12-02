@@ -125,7 +125,7 @@
           technitium2 = {
             loadBalancer.servers = [
               {
-                url = "http://192.168.0.192:5380";
+                url = "http://100.64.0.1:5380";
               }
             ];
           };
@@ -191,13 +191,12 @@
             tls.certResolver = "letsencrypt";
             # middlewares = ["authentik"];
           };
-          technitium2 = {
-            entryPoints = ["websecure"];
-            rule = "Host(`ns2.bikingalong.com`)";
-            service = "technitium";
-            tls.certResolver = "letsencrypt";
-            # middlewares = ["authentik"];
-          };
+          # technitium2 = {
+          #   entryPoints = ["websecure"];
+          #   rule = "Host(`ns2.bikingalong.com`)";
+          #   service = "technitium";
+          #   tls.certResolver = "letsencrypt";
+          # };
         };
       };
     };
