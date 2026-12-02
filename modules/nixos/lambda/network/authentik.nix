@@ -13,6 +13,7 @@
           "::1/128"
           "100.64.0.0/10"
           "192.168.0.0/24"
+          "104.204.64.67/23"
         ];
         disable_startup_analytics = true;
         avatars = "gravatar";

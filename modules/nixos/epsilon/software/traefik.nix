@@ -122,13 +122,13 @@
               }
             ];
           };
-          # technitium2 = {
-          #   loadBalancer.servers = [
-          #     {
-          #       url = "http://192.168.0.192:80";
-          #     }
-          #   ];
-          # };
+          technitium2 = {
+            loadBalancer.servers = [
+              {
+                url = "http://192.168.0.192:5380";
+              }
+            ];
+          };
         };
         routers = {
           catchall-404 = {
