@@ -151,7 +151,7 @@
           islandSatelliteGap = 0;
           islandSatelliteBackground = true;
           islandSatelliteGothCorners = false;
-          islandSatellitePosition = "island";
+          islandSatellitePosition = "edges";
           islandSatelliteSwoopRadius = 30;
           connectedPopouts = true;
         }
