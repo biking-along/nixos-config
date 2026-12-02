@@ -119,7 +119,7 @@
           rule = "Host(`ns2.bikingalong.com`)";
           service = "technitium-dns";
           tls.certResolver = "letsencrypt";
-          middlewares = ["authentik"];
+          # middlewares = ["authentik"];
         };
         dashboard = {
           entryPoints = ["websecure"];
