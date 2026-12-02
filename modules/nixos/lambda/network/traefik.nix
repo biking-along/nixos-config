@@ -71,7 +71,7 @@
         technitium-dns = {
           loadBalancer.servers = [
             {
-              url = "http://0.0.0.0:5380";
+              url = "http://192.168.0.192:5380";
             }
           ];
         };
