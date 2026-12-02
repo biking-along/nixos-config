@@ -1,19 +1,18 @@
 {
   age.secrets."traefik.env" = {
-    file = ../../../../secrets/traefik.env.age;
+    file = ../../../../secrets/traefikEpsilon.env.age;
     mode = "770";
   };
   services.traefik = {
     enable = true;
-    environmentFiles = ["/run/agenix/traefik.env"];
+    environmentFiles = ["/run/agenix/traefikEpsilon.env"];
     staticConfigOptions = {
-      environmentFiles = ["/run/agenix/traefik.env"];
       api.dashboard = true;
       certificatesResolvers."letsencrypt".acme = {
         email = "bikingalong@pm.me";
         storage = "/var/lib/traefik/acme.json";
         dnsChallenge = {
-          provider = "cloudflare";
+          provider = "rfc2136";
           resolvers = ["1.1.1.1:53" "9.9.9.9:53"];
           propagation = {
             delayBeforeChecks = "10s";
