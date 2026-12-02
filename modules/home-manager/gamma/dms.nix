@@ -156,6 +156,16 @@
           connectedPopouts = true;
         }
       ];
+      dockConfigs = [
+        {
+          id = "dock";
+          name = "Dock";
+          enabled = false;
+          sceenPreferences = [
+            "all"
+          ];
+        }
+      ];
       controlCenterWidgets = [
         {
           id = "volumeSlider";
