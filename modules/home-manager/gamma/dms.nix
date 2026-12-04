@@ -153,7 +153,7 @@
           islandSatelliteGothCorners = false;
           islandSatellitePosition = "edges";
           islandSatelliteSwoopRadius = 30;
-          connectedPopouts = true;
+          connectedPopouts = false;
         }
       ];
       dockConfigs = [
