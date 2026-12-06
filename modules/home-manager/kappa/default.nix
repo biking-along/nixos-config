@@ -4,5 +4,6 @@
     ./gnome.nix
     ./homePkgs.nix
     # ./trayscale.nix
+    ./retroarch.nix
   ];
 }
