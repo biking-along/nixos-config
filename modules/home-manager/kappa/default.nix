@@ -5,5 +5,6 @@
     ./homePkgs.nix
     # ./trayscale.nix
     ./retroarch.nix
+    ./uv.nix
   ];
 }
