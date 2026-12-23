@@ -87,6 +87,16 @@
               ];
             };
           };
+          photos = {
+            loadBalancer = {
+              passHostHeader = true;
+              servers = [
+                {
+                  url = "http://100.64.0.1:2283";
+                }
+              ];
+            };
+          };
           headscale = {
             loadBalancer.servers = [
               {
@@ -157,6 +167,12 @@
             entryPoints = ["websecure"];
             rule = "Host(`authentik.bikingalong.com`) || HostRegexp(`{subdomain:[a-z0-9]+}.bikingalong.com`) && PathPrefix(`/outpost.goauthentik.io/`)";
             service = "auth";
+            tls.certResolver = "letsencrypt";
+          };
+          photos = {
+            entryPoints = ["websecure"];
+            rule = "Host(`photos.bikingalong.com`)";
+            service = "photos";
             tls.certResolver = "letsencrypt";
           };
           headscale = {
